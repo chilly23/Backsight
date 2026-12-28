@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Backsight Rust</string>
+    <string name="channel_status">Protection status</string>
+    <string name="channel_alerts">Alerts</string>
+    <string name="channel_stopped">Protection stopped</string>
+    <string name="status_title">Backsight is on</string>
+    <string name="status_body">Watching for devices that keep turning up</string>
+    <string name="action_stop">Stop</string>
+    <string name="alert_public">Open Backsight</string>
+    <string name="stopped_title">Protection stopped</string>
+    <string name="stopped_body">Open Backsight to turn it on again</string>
+    <string name="unlock_title">Unlock Backsight</string>
+</resources>
